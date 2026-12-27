@@ -1,13 +1,20 @@
-# 4x4 Systolic Array — Verilator port
+# 4x4 Systolic Array — Verilator Port
 
-This folder contains the original systolic-array RTL and original UVM testbench
-source files extracted from the supplied `verif_src(1).gz` archive. The
-Micro-CNN project has intentionally been excluded.
+## Project Background and Attribution
 
-The DUT RTL is in `rtl/`; the UVM source is in `tb/`. The original testbench
-architecture and test classes are retained. The Makefile replaces the original
-VCS invocation with Verilator and uses `UVM_NO_DPI`, matching the previously
-established local UVM setup.
+This project is based on an exercise from the **SemiX 2026 Summit**, shared by **Prof. Nitin Sarangdhar**.
+
+The original 4x4 Systolic Array RTL design and UVM testbench source files were provided as part of this exercise. The primary objective of this work was to adapt the existing verification environment to run using **Verilator instead of Synopsys VCS**, leveraging open-source simulation tools and UVM methodologies.
+
+The original DUT RTL, UVM testbench architecture and test classes have been retained. The modifications are limited to adapting the build and simulation flow to support Verilator and the locally configured open-source UVM environment.
+
+This repository documents the Verilator-based port and execution of the provided 4x4 Systolic Array verification project. It is not an independently developed RTL design or UVM verification environment.
+
+---
+
+This folder contains the original systolic-array RTL and original UVM testbench source files extracted from the supplied `verif_src(1).gz` archive. The Micro-CNN project has intentionally been excluded.
+
+The DUT RTL is in `rtl/`; the UVM source is in `tb/`. The original testbench architecture and test classes are retained. The Makefile replaces the original VCS invocation with Verilator and uses `UVM_NO_DPI`, matching the previously established local UVM setup.
 
 ## Prerequisites
 
@@ -17,6 +24,7 @@ established local UVM setup.
   (or set `UVM_HOME` to the actual `src` directory)
 
 Check:
+
 ```bash
 verilator --version
 echo "$UVM_HOME"
@@ -26,9 +34,11 @@ test -f "$UVM_HOME/uvm_pkg.sv" && echo "UVM found"
 ## Compile only
 
 From this folder:
+
 ```bash
 make compile
 ```
+
 The executable is `obj_dir/Vtb_top`.
 
 ## Run tests
@@ -44,29 +54,28 @@ make run TEST=sa_regress_test NUM_ITEMS=20 SEED=4
 ```
 
 List tests:
+
 ```bash
 make list-tests
 ```
 
 Run with more verbose UVM messages:
+
 ```bash
 make run TEST=sa_corner_test VERB=UVM_HIGH
 ```
 
 Clean generated build and logs:
+
 ```bash
 make clean
 ```
+## Verification Status
 
-## Important
+The original 4x4 Systolic Array RTL and UVM testbench were adapted to run using Verilator with the open-source UVM 2020-3.2 environment instead of Synopsys VCS.
 
-This is a first-pass Verilator build recipe, not a claim that the port has
-already compiled or simulated successfully. The original README explicitly
-describes the source UVM testbench as written for VCS and not yet compiled
-there. Verilator may expose unsupported SystemVerilog/UVM features. If that
-happens, capture the first error and address only the minimum compatibility
-issue needed to run the supplied testbench. Do not alter the professor-provided
-RTL or silently replace the original verification architecture.
+The project was successfully compiled using `make compile`, followed by the execution of individual UVM test cases through the Verilator-based simulation flow.
 
-`+verilator+seed+N` controls Verilator's random seed. The original VCS
-`+ntb_random_seed` option is not used here.
+The accompanying simulation logs document the compilation and test execution results.
+
+`+verilator+seed+N` controls Verilator's random seed. The original VCS `+ntb_random_seed` option is not used here.
