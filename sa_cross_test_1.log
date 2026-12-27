@@ -1,0 +1,577 @@
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(210) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test sa_cross_test...
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(531) @ 0: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------
+Name                         Type                    Size  Value
+----------------------------------------------------------------
+<unnamed>                    uvm_root                -     @65  
+  uvm_test_top               sa_cross_test           -     @159 
+    env                      sa_env                  -     @229 
+      agt                    sa_agent                -     @238 
+        drv                  sa_driver               -     @441 
+          rsp_port           uvm_analysis_port       -     @458 
+          seq_item_port      uvm_seq_item_pull_port  -     @449 
+        mon                  sa_monitor              -     @292 
+          in_ap              uvm_analysis_port       -     @300 
+          out_ap             uvm_analysis_port       -     @309 
+        sqr                  uvm_sequencer           -     @318 
+          rsp_export         uvm_analysis_export     -     @326 
+          seq_item_export    uvm_seq_item_pull_imp   -     @432 
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+      cov                    sa_coverage             -     @273 
+        analysis_imp         uvm_analysis_imp        -     @281 
+      sb                     sa_scoreboard           -     @246 
+        in_imp               uvm_analysis_imp_in     -     @254 
+        out_imp              uvm_analysis_imp_out    -     @264 
+----------------------------------------------------------------
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/sa_scoreboard.sv(73) @ 225000: uvm_test_top.env.sb [SB] op #1 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 395000: uvm_test_top.env.sb [SB] op #2 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 565000: uvm_test_top.env.sb [SB] op #3 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 735000: uvm_test_top.env.sb [SB] op #4 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 905000: uvm_test_top.env.sb [SB] op #5 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1075000: uvm_test_top.env.sb [SB] op #6 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1245000: uvm_test_top.env.sb [SB] op #7 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1415000: uvm_test_top.env.sb [SB] op #8 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1585000: uvm_test_top.env.sb [SB] op #9 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1755000: uvm_test_top.env.sb [SB] op #10 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 1925000: uvm_test_top.env.sb [SB] op #11 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2095000: uvm_test_top.env.sb [SB] op #12 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2265000: uvm_test_top.env.sb [SB] op #13 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2435000: uvm_test_top.env.sb [SB] op #14 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2605000: uvm_test_top.env.sb [SB] op #15 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2775000: uvm_test_top.env.sb [SB] op #16 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 2945000: uvm_test_top.env.sb [SB] op #17 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3115000: uvm_test_top.env.sb [SB] op #18 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3285000: uvm_test_top.env.sb [SB] op #19 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3455000: uvm_test_top.env.sb [SB] op #20 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3625000: uvm_test_top.env.sb [SB] op #21 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3795000: uvm_test_top.env.sb [SB] op #22 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 3965000: uvm_test_top.env.sb [SB] op #23 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4135000: uvm_test_top.env.sb [SB] op #24 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4305000: uvm_test_top.env.sb [SB] op #25 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4475000: uvm_test_top.env.sb [SB] op #26 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4645000: uvm_test_top.env.sb [SB] op #27 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4815000: uvm_test_top.env.sb [SB] op #28 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 4985000: uvm_test_top.env.sb [SB] op #29 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 5155000: uvm_test_top.env.sb [SB] op #30 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 5325000: uvm_test_top.env.sb [SB] op #31 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 5495000: uvm_test_top.env.sb [SB] op #32 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 5665000: uvm_test_top.env.sb [SB] op #33 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 5835000: uvm_test_top.env.sb [SB] op #34 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6005000: uvm_test_top.env.sb [SB] op #35 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6175000: uvm_test_top.env.sb [SB] op #36 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6345000: uvm_test_top.env.sb [SB] op #37 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6515000: uvm_test_top.env.sb [SB] op #38 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6685000: uvm_test_top.env.sb [SB] op #39 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 6855000: uvm_test_top.env.sb [SB] op #40 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7025000: uvm_test_top.env.sb [SB] op #41 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7195000: uvm_test_top.env.sb [SB] op #42 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7365000: uvm_test_top.env.sb [SB] op #43 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7535000: uvm_test_top.env.sb [SB] op #44 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7705000: uvm_test_top.env.sb [SB] op #45 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 7875000: uvm_test_top.env.sb [SB] op #46 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8045000: uvm_test_top.env.sb [SB] op #47 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8215000: uvm_test_top.env.sb [SB] op #48 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8385000: uvm_test_top.env.sb [SB] op #49 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8555000: uvm_test_top.env.sb [SB] op #50 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8725000: uvm_test_top.env.sb [SB] op #51 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 8895000: uvm_test_top.env.sb [SB] op #52 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9065000: uvm_test_top.env.sb [SB] op #53 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9235000: uvm_test_top.env.sb [SB] op #54 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9405000: uvm_test_top.env.sb [SB] op #55 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9575000: uvm_test_top.env.sb [SB] op #56 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9745000: uvm_test_top.env.sb [SB] op #57 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 9915000: uvm_test_top.env.sb [SB] op #58 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10085000: uvm_test_top.env.sb [SB] op #59 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10255000: uvm_test_top.env.sb [SB] op #60 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10425000: uvm_test_top.env.sb [SB] op #61 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10595000: uvm_test_top.env.sb [SB] op #62 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10765000: uvm_test_top.env.sb [SB] op #63 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 10935000: uvm_test_top.env.sb [SB] op #64 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11105000: uvm_test_top.env.sb [SB] op #65 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11275000: uvm_test_top.env.sb [SB] op #66 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11445000: uvm_test_top.env.sb [SB] op #67 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11615000: uvm_test_top.env.sb [SB] op #68 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11785000: uvm_test_top.env.sb [SB] op #69 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 11955000: uvm_test_top.env.sb [SB] op #70 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12125000: uvm_test_top.env.sb [SB] op #71 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12295000: uvm_test_top.env.sb [SB] op #72 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12465000: uvm_test_top.env.sb [SB] op #73 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12635000: uvm_test_top.env.sb [SB] op #74 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12805000: uvm_test_top.env.sb [SB] op #75 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 12975000: uvm_test_top.env.sb [SB] op #76 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13145000: uvm_test_top.env.sb [SB] op #77 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13315000: uvm_test_top.env.sb [SB] op #78 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13485000: uvm_test_top.env.sb [SB] op #79 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13655000: uvm_test_top.env.sb [SB] op #80 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13825000: uvm_test_top.env.sb [SB] op #81 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 13995000: uvm_test_top.env.sb [SB] op #82 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 14165000: uvm_test_top.env.sb [SB] op #83 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 14335000: uvm_test_top.env.sb [SB] op #84 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 14505000: uvm_test_top.env.sb [SB] op #85 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 14675000: uvm_test_top.env.sb [SB] op #86 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 14845000: uvm_test_top.env.sb [SB] op #87 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15015000: uvm_test_top.env.sb [SB] op #88 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15185000: uvm_test_top.env.sb [SB] op #89 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15355000: uvm_test_top.env.sb [SB] op #90 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15525000: uvm_test_top.env.sb [SB] op #91 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15695000: uvm_test_top.env.sb [SB] op #92 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 15865000: uvm_test_top.env.sb [SB] op #93 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16035000: uvm_test_top.env.sb [SB] op #94 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16205000: uvm_test_top.env.sb [SB] op #95 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16375000: uvm_test_top.env.sb [SB] op #96 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16545000: uvm_test_top.env.sb [SB] op #97 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16715000: uvm_test_top.env.sb [SB] op #98 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 16885000: uvm_test_top.env.sb [SB] op #99 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17055000: uvm_test_top.env.sb [SB] op #100 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17225000: uvm_test_top.env.sb [SB] op #101 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17395000: uvm_test_top.env.sb [SB] op #102 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17565000: uvm_test_top.env.sb [SB] op #103 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17735000: uvm_test_top.env.sb [SB] op #104 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 17905000: uvm_test_top.env.sb [SB] op #105 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18075000: uvm_test_top.env.sb [SB] op #106 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18245000: uvm_test_top.env.sb [SB] op #107 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18415000: uvm_test_top.env.sb [SB] op #108 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18585000: uvm_test_top.env.sb [SB] op #109 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18755000: uvm_test_top.env.sb [SB] op #110 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 18925000: uvm_test_top.env.sb [SB] op #111 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19095000: uvm_test_top.env.sb [SB] op #112 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19265000: uvm_test_top.env.sb [SB] op #113 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19435000: uvm_test_top.env.sb [SB] op #114 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19605000: uvm_test_top.env.sb [SB] op #115 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19775000: uvm_test_top.env.sb [SB] op #116 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 19945000: uvm_test_top.env.sb [SB] op #117 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20115000: uvm_test_top.env.sb [SB] op #118 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20285000: uvm_test_top.env.sb [SB] op #119 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20455000: uvm_test_top.env.sb [SB] op #120 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20625000: uvm_test_top.env.sb [SB] op #121 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20795000: uvm_test_top.env.sb [SB] op #122 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 20965000: uvm_test_top.env.sb [SB] op #123 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21135000: uvm_test_top.env.sb [SB] op #124 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21305000: uvm_test_top.env.sb [SB] op #125 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21475000: uvm_test_top.env.sb [SB] op #126 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21645000: uvm_test_top.env.sb [SB] op #127 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21815000: uvm_test_top.env.sb [SB] op #128 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 21985000: uvm_test_top.env.sb [SB] op #129 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 22155000: uvm_test_top.env.sb [SB] op #130 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 22325000: uvm_test_top.env.sb [SB] op #131 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 22495000: uvm_test_top.env.sb [SB] op #132 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 22665000: uvm_test_top.env.sb [SB] op #133 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 22835000: uvm_test_top.env.sb [SB] op #134 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23005000: uvm_test_top.env.sb [SB] op #135 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23175000: uvm_test_top.env.sb [SB] op #136 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23345000: uvm_test_top.env.sb [SB] op #137 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23515000: uvm_test_top.env.sb [SB] op #138 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23685000: uvm_test_top.env.sb [SB] op #139 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 23855000: uvm_test_top.env.sb [SB] op #140 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24025000: uvm_test_top.env.sb [SB] op #141 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24195000: uvm_test_top.env.sb [SB] op #142 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24365000: uvm_test_top.env.sb [SB] op #143 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24535000: uvm_test_top.env.sb [SB] op #144 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24705000: uvm_test_top.env.sb [SB] op #145 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 24875000: uvm_test_top.env.sb [SB] op #146 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25045000: uvm_test_top.env.sb [SB] op #147 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25215000: uvm_test_top.env.sb [SB] op #148 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25385000: uvm_test_top.env.sb [SB] op #149 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25555000: uvm_test_top.env.sb [SB] op #150 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25725000: uvm_test_top.env.sb [SB] op #151 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 25895000: uvm_test_top.env.sb [SB] op #152 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26065000: uvm_test_top.env.sb [SB] op #153 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26235000: uvm_test_top.env.sb [SB] op #154 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26405000: uvm_test_top.env.sb [SB] op #155 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26575000: uvm_test_top.env.sb [SB] op #156 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26745000: uvm_test_top.env.sb [SB] op #157 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 26915000: uvm_test_top.env.sb [SB] op #158 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27085000: uvm_test_top.env.sb [SB] op #159 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27255000: uvm_test_top.env.sb [SB] op #160 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27425000: uvm_test_top.env.sb [SB] op #161 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27595000: uvm_test_top.env.sb [SB] op #162 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27765000: uvm_test_top.env.sb [SB] op #163 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 27935000: uvm_test_top.env.sb [SB] op #164 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28105000: uvm_test_top.env.sb [SB] op #165 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28275000: uvm_test_top.env.sb [SB] op #166 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28445000: uvm_test_top.env.sb [SB] op #167 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28615000: uvm_test_top.env.sb [SB] op #168 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28785000: uvm_test_top.env.sb [SB] op #169 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 28955000: uvm_test_top.env.sb [SB] op #170 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29125000: uvm_test_top.env.sb [SB] op #171 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29295000: uvm_test_top.env.sb [SB] op #172 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29465000: uvm_test_top.env.sb [SB] op #173 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29635000: uvm_test_top.env.sb [SB] op #174 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29805000: uvm_test_top.env.sb [SB] op #175 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 29975000: uvm_test_top.env.sb [SB] op #176 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30145000: uvm_test_top.env.sb [SB] op #177 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30315000: uvm_test_top.env.sb [SB] op #178 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30485000: uvm_test_top.env.sb [SB] op #179 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30655000: uvm_test_top.env.sb [SB] op #180 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30825000: uvm_test_top.env.sb [SB] op #181 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 30995000: uvm_test_top.env.sb [SB] op #182 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 31165000: uvm_test_top.env.sb [SB] op #183 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 31335000: uvm_test_top.env.sb [SB] op #184 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 31505000: uvm_test_top.env.sb [SB] op #185 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 31675000: uvm_test_top.env.sb [SB] op #186 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 31845000: uvm_test_top.env.sb [SB] op #187 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32015000: uvm_test_top.env.sb [SB] op #188 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32185000: uvm_test_top.env.sb [SB] op #189 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32355000: uvm_test_top.env.sb [SB] op #190 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32525000: uvm_test_top.env.sb [SB] op #191 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32695000: uvm_test_top.env.sb [SB] op #192 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 32865000: uvm_test_top.env.sb [SB] op #193 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33035000: uvm_test_top.env.sb [SB] op #194 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33205000: uvm_test_top.env.sb [SB] op #195 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33375000: uvm_test_top.env.sb [SB] op #196 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33545000: uvm_test_top.env.sb [SB] op #197 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33715000: uvm_test_top.env.sb [SB] op #198 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 33885000: uvm_test_top.env.sb [SB] op #199 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34055000: uvm_test_top.env.sb [SB] op #200 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34225000: uvm_test_top.env.sb [SB] op #201 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34395000: uvm_test_top.env.sb [SB] op #202 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34565000: uvm_test_top.env.sb [SB] op #203 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34735000: uvm_test_top.env.sb [SB] op #204 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 34905000: uvm_test_top.env.sb [SB] op #205 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35075000: uvm_test_top.env.sb [SB] op #206 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35245000: uvm_test_top.env.sb [SB] op #207 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35415000: uvm_test_top.env.sb [SB] op #208 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35585000: uvm_test_top.env.sb [SB] op #209 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35755000: uvm_test_top.env.sb [SB] op #210 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 35925000: uvm_test_top.env.sb [SB] op #211 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36095000: uvm_test_top.env.sb [SB] op #212 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36265000: uvm_test_top.env.sb [SB] op #213 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36435000: uvm_test_top.env.sb [SB] op #214 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36605000: uvm_test_top.env.sb [SB] op #215 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36775000: uvm_test_top.env.sb [SB] op #216 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 36945000: uvm_test_top.env.sb [SB] op #217 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37115000: uvm_test_top.env.sb [SB] op #218 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37285000: uvm_test_top.env.sb [SB] op #219 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37455000: uvm_test_top.env.sb [SB] op #220 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37625000: uvm_test_top.env.sb [SB] op #221 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37795000: uvm_test_top.env.sb [SB] op #222 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 37965000: uvm_test_top.env.sb [SB] op #223 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38135000: uvm_test_top.env.sb [SB] op #224 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38305000: uvm_test_top.env.sb [SB] op #225 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38475000: uvm_test_top.env.sb [SB] op #226 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38645000: uvm_test_top.env.sb [SB] op #227 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38815000: uvm_test_top.env.sb [SB] op #228 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 38985000: uvm_test_top.env.sb [SB] op #229 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 39155000: uvm_test_top.env.sb [SB] op #230 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 39325000: uvm_test_top.env.sb [SB] op #231 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 39495000: uvm_test_top.env.sb [SB] op #232 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 39665000: uvm_test_top.env.sb [SB] op #233 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 39835000: uvm_test_top.env.sb [SB] op #234 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40005000: uvm_test_top.env.sb [SB] op #235 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40175000: uvm_test_top.env.sb [SB] op #236 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40345000: uvm_test_top.env.sb [SB] op #237 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40515000: uvm_test_top.env.sb [SB] op #238 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40685000: uvm_test_top.env.sb [SB] op #239 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 40855000: uvm_test_top.env.sb [SB] op #240 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41025000: uvm_test_top.env.sb [SB] op #241 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41195000: uvm_test_top.env.sb [SB] op #242 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41365000: uvm_test_top.env.sb [SB] op #243 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41535000: uvm_test_top.env.sb [SB] op #244 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41705000: uvm_test_top.env.sb [SB] op #245 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 41875000: uvm_test_top.env.sb [SB] op #246 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42045000: uvm_test_top.env.sb [SB] op #247 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42215000: uvm_test_top.env.sb [SB] op #248 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42385000: uvm_test_top.env.sb [SB] op #249 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42555000: uvm_test_top.env.sb [SB] op #250 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42725000: uvm_test_top.env.sb [SB] op #251 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 42895000: uvm_test_top.env.sb [SB] op #252 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43065000: uvm_test_top.env.sb [SB] op #253 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43235000: uvm_test_top.env.sb [SB] op #254 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43405000: uvm_test_top.env.sb [SB] op #255 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43575000: uvm_test_top.env.sb [SB] op #256 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43745000: uvm_test_top.env.sb [SB] op #257 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 43915000: uvm_test_top.env.sb [SB] op #258 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44085000: uvm_test_top.env.sb [SB] op #259 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44255000: uvm_test_top.env.sb [SB] op #260 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44425000: uvm_test_top.env.sb [SB] op #261 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44595000: uvm_test_top.env.sb [SB] op #262 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44765000: uvm_test_top.env.sb [SB] op #263 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 44935000: uvm_test_top.env.sb [SB] op #264 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45105000: uvm_test_top.env.sb [SB] op #265 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45275000: uvm_test_top.env.sb [SB] op #266 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45445000: uvm_test_top.env.sb [SB] op #267 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45615000: uvm_test_top.env.sb [SB] op #268 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45785000: uvm_test_top.env.sb [SB] op #269 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 45955000: uvm_test_top.env.sb [SB] op #270 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46125000: uvm_test_top.env.sb [SB] op #271 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46295000: uvm_test_top.env.sb [SB] op #272 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46465000: uvm_test_top.env.sb [SB] op #273 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46635000: uvm_test_top.env.sb [SB] op #274 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46805000: uvm_test_top.env.sb [SB] op #275 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 46975000: uvm_test_top.env.sb [SB] op #276 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47145000: uvm_test_top.env.sb [SB] op #277 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47315000: uvm_test_top.env.sb [SB] op #278 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47485000: uvm_test_top.env.sb [SB] op #279 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47655000: uvm_test_top.env.sb [SB] op #280 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47825000: uvm_test_top.env.sb [SB] op #281 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 47995000: uvm_test_top.env.sb [SB] op #282 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 48165000: uvm_test_top.env.sb [SB] op #283 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 48335000: uvm_test_top.env.sb [SB] op #284 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 48505000: uvm_test_top.env.sb [SB] op #285 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 48675000: uvm_test_top.env.sb [SB] op #286 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 48845000: uvm_test_top.env.sb [SB] op #287 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49015000: uvm_test_top.env.sb [SB] op #288 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49185000: uvm_test_top.env.sb [SB] op #289 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49355000: uvm_test_top.env.sb [SB] op #290 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49525000: uvm_test_top.env.sb [SB] op #291 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49695000: uvm_test_top.env.sb [SB] op #292 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 49865000: uvm_test_top.env.sb [SB] op #293 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50035000: uvm_test_top.env.sb [SB] op #294 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50205000: uvm_test_top.env.sb [SB] op #295 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50375000: uvm_test_top.env.sb [SB] op #296 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50545000: uvm_test_top.env.sb [SB] op #297 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50715000: uvm_test_top.env.sb [SB] op #298 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 50885000: uvm_test_top.env.sb [SB] op #299 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51055000: uvm_test_top.env.sb [SB] op #300 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51225000: uvm_test_top.env.sb [SB] op #301 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51395000: uvm_test_top.env.sb [SB] op #302 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51565000: uvm_test_top.env.sb [SB] op #303 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51735000: uvm_test_top.env.sb [SB] op #304 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 51905000: uvm_test_top.env.sb [SB] op #305 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52075000: uvm_test_top.env.sb [SB] op #306 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52245000: uvm_test_top.env.sb [SB] op #307 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52415000: uvm_test_top.env.sb [SB] op #308 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52585000: uvm_test_top.env.sb [SB] op #309 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52755000: uvm_test_top.env.sb [SB] op #310 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 52925000: uvm_test_top.env.sb [SB] op #311 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53095000: uvm_test_top.env.sb [SB] op #312 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53265000: uvm_test_top.env.sb [SB] op #313 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53435000: uvm_test_top.env.sb [SB] op #314 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53605000: uvm_test_top.env.sb [SB] op #315 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53775000: uvm_test_top.env.sb [SB] op #316 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 53945000: uvm_test_top.env.sb [SB] op #317 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54115000: uvm_test_top.env.sb [SB] op #318 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54285000: uvm_test_top.env.sb [SB] op #319 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54455000: uvm_test_top.env.sb [SB] op #320 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54625000: uvm_test_top.env.sb [SB] op #321 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54795000: uvm_test_top.env.sb [SB] op #322 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 54965000: uvm_test_top.env.sb [SB] op #323 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55135000: uvm_test_top.env.sb [SB] op #324 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55305000: uvm_test_top.env.sb [SB] op #325 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55475000: uvm_test_top.env.sb [SB] op #326 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55645000: uvm_test_top.env.sb [SB] op #327 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55815000: uvm_test_top.env.sb [SB] op #328 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 55985000: uvm_test_top.env.sb [SB] op #329 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 56155000: uvm_test_top.env.sb [SB] op #330 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 56325000: uvm_test_top.env.sb [SB] op #331 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 56495000: uvm_test_top.env.sb [SB] op #332 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 56665000: uvm_test_top.env.sb [SB] op #333 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 56835000: uvm_test_top.env.sb [SB] op #334 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57005000: uvm_test_top.env.sb [SB] op #335 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57175000: uvm_test_top.env.sb [SB] op #336 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57345000: uvm_test_top.env.sb [SB] op #337 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57515000: uvm_test_top.env.sb [SB] op #338 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57685000: uvm_test_top.env.sb [SB] op #339 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 57855000: uvm_test_top.env.sb [SB] op #340 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58025000: uvm_test_top.env.sb [SB] op #341 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58195000: uvm_test_top.env.sb [SB] op #342 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58365000: uvm_test_top.env.sb [SB] op #343 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58535000: uvm_test_top.env.sb [SB] op #344 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58705000: uvm_test_top.env.sb [SB] op #345 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 58875000: uvm_test_top.env.sb [SB] op #346 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59045000: uvm_test_top.env.sb [SB] op #347 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59215000: uvm_test_top.env.sb [SB] op #348 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59385000: uvm_test_top.env.sb [SB] op #349 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59555000: uvm_test_top.env.sb [SB] op #350 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59725000: uvm_test_top.env.sb [SB] op #351 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 59895000: uvm_test_top.env.sb [SB] op #352 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60065000: uvm_test_top.env.sb [SB] op #353 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60235000: uvm_test_top.env.sb [SB] op #354 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60405000: uvm_test_top.env.sb [SB] op #355 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60575000: uvm_test_top.env.sb [SB] op #356 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60745000: uvm_test_top.env.sb [SB] op #357 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 60915000: uvm_test_top.env.sb [SB] op #358 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61085000: uvm_test_top.env.sb [SB] op #359 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61255000: uvm_test_top.env.sb [SB] op #360 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61425000: uvm_test_top.env.sb [SB] op #361 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61595000: uvm_test_top.env.sb [SB] op #362 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61765000: uvm_test_top.env.sb [SB] op #363 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 61935000: uvm_test_top.env.sb [SB] op #364 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62105000: uvm_test_top.env.sb [SB] op #365 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62275000: uvm_test_top.env.sb [SB] op #366 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62445000: uvm_test_top.env.sb [SB] op #367 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62615000: uvm_test_top.env.sb [SB] op #368 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62785000: uvm_test_top.env.sb [SB] op #369 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 62955000: uvm_test_top.env.sb [SB] op #370 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63125000: uvm_test_top.env.sb [SB] op #371 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63295000: uvm_test_top.env.sb [SB] op #372 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63465000: uvm_test_top.env.sb [SB] op #373 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63635000: uvm_test_top.env.sb [SB] op #374 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63805000: uvm_test_top.env.sb [SB] op #375 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 63975000: uvm_test_top.env.sb [SB] op #376 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64145000: uvm_test_top.env.sb [SB] op #377 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64315000: uvm_test_top.env.sb [SB] op #378 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64485000: uvm_test_top.env.sb [SB] op #379 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64655000: uvm_test_top.env.sb [SB] op #380 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64825000: uvm_test_top.env.sb [SB] op #381 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 64995000: uvm_test_top.env.sb [SB] op #382 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 65165000: uvm_test_top.env.sb [SB] op #383 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 65335000: uvm_test_top.env.sb [SB] op #384 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 65505000: uvm_test_top.env.sb [SB] op #385 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 65675000: uvm_test_top.env.sb [SB] op #386 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 65845000: uvm_test_top.env.sb [SB] op #387 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66015000: uvm_test_top.env.sb [SB] op #388 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66185000: uvm_test_top.env.sb [SB] op #389 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66355000: uvm_test_top.env.sb [SB] op #390 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66525000: uvm_test_top.env.sb [SB] op #391 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66695000: uvm_test_top.env.sb [SB] op #392 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 66865000: uvm_test_top.env.sb [SB] op #393 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67035000: uvm_test_top.env.sb [SB] op #394 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67205000: uvm_test_top.env.sb [SB] op #395 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67375000: uvm_test_top.env.sb [SB] op #396 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67545000: uvm_test_top.env.sb [SB] op #397 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67715000: uvm_test_top.env.sb [SB] op #398 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 67885000: uvm_test_top.env.sb [SB] op #399 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68055000: uvm_test_top.env.sb [SB] op #400 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68225000: uvm_test_top.env.sb [SB] op #401 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68395000: uvm_test_top.env.sb [SB] op #402 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68565000: uvm_test_top.env.sb [SB] op #403 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68735000: uvm_test_top.env.sb [SB] op #404 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 68905000: uvm_test_top.env.sb [SB] op #405 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69075000: uvm_test_top.env.sb [SB] op #406 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69245000: uvm_test_top.env.sb [SB] op #407 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69415000: uvm_test_top.env.sb [SB] op #408 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69585000: uvm_test_top.env.sb [SB] op #409 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69755000: uvm_test_top.env.sb [SB] op #410 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 69925000: uvm_test_top.env.sb [SB] op #411 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70095000: uvm_test_top.env.sb [SB] op #412 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70265000: uvm_test_top.env.sb [SB] op #413 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70435000: uvm_test_top.env.sb [SB] op #414 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70605000: uvm_test_top.env.sb [SB] op #415 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70775000: uvm_test_top.env.sb [SB] op #416 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 70945000: uvm_test_top.env.sb [SB] op #417 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71115000: uvm_test_top.env.sb [SB] op #418 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71285000: uvm_test_top.env.sb [SB] op #419 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71455000: uvm_test_top.env.sb [SB] op #420 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71625000: uvm_test_top.env.sb [SB] op #421 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71795000: uvm_test_top.env.sb [SB] op #422 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 71965000: uvm_test_top.env.sb [SB] op #423 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72135000: uvm_test_top.env.sb [SB] op #424 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72305000: uvm_test_top.env.sb [SB] op #425 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72475000: uvm_test_top.env.sb [SB] op #426 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72645000: uvm_test_top.env.sb [SB] op #427 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72815000: uvm_test_top.env.sb [SB] op #428 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 72985000: uvm_test_top.env.sb [SB] op #429 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 73155000: uvm_test_top.env.sb [SB] op #430 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 73325000: uvm_test_top.env.sb [SB] op #431 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 73495000: uvm_test_top.env.sb [SB] op #432 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 73665000: uvm_test_top.env.sb [SB] op #433 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 73835000: uvm_test_top.env.sb [SB] op #434 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74005000: uvm_test_top.env.sb [SB] op #435 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74175000: uvm_test_top.env.sb [SB] op #436 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74345000: uvm_test_top.env.sb [SB] op #437 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74515000: uvm_test_top.env.sb [SB] op #438 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74685000: uvm_test_top.env.sb [SB] op #439 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 74855000: uvm_test_top.env.sb [SB] op #440 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75025000: uvm_test_top.env.sb [SB] op #441 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75195000: uvm_test_top.env.sb [SB] op #442 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75365000: uvm_test_top.env.sb [SB] op #443 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75535000: uvm_test_top.env.sb [SB] op #444 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75705000: uvm_test_top.env.sb [SB] op #445 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 75875000: uvm_test_top.env.sb [SB] op #446 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76045000: uvm_test_top.env.sb [SB] op #447 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76215000: uvm_test_top.env.sb [SB] op #448 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76385000: uvm_test_top.env.sb [SB] op #449 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76555000: uvm_test_top.env.sb [SB] op #450 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76725000: uvm_test_top.env.sb [SB] op #451 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 76895000: uvm_test_top.env.sb [SB] op #452 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77065000: uvm_test_top.env.sb [SB] op #453 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77235000: uvm_test_top.env.sb [SB] op #454 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77405000: uvm_test_top.env.sb [SB] op #455 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77575000: uvm_test_top.env.sb [SB] op #456 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77745000: uvm_test_top.env.sb [SB] op #457 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 77915000: uvm_test_top.env.sb [SB] op #458 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78085000: uvm_test_top.env.sb [SB] op #459 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78255000: uvm_test_top.env.sb [SB] op #460 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78425000: uvm_test_top.env.sb [SB] op #461 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78595000: uvm_test_top.env.sb [SB] op #462 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78765000: uvm_test_top.env.sb [SB] op #463 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 78935000: uvm_test_top.env.sb [SB] op #464 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79105000: uvm_test_top.env.sb [SB] op #465 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79275000: uvm_test_top.env.sb [SB] op #466 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79445000: uvm_test_top.env.sb [SB] op #467 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79615000: uvm_test_top.env.sb [SB] op #468 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79785000: uvm_test_top.env.sb [SB] op #469 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 79955000: uvm_test_top.env.sb [SB] op #470 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80125000: uvm_test_top.env.sb [SB] op #471 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80295000: uvm_test_top.env.sb [SB] op #472 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80465000: uvm_test_top.env.sb [SB] op #473 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80635000: uvm_test_top.env.sb [SB] op #474 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80805000: uvm_test_top.env.sb [SB] op #475 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 80975000: uvm_test_top.env.sb [SB] op #476 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81145000: uvm_test_top.env.sb [SB] op #477 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81315000: uvm_test_top.env.sb [SB] op #478 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81485000: uvm_test_top.env.sb [SB] op #479 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81655000: uvm_test_top.env.sb [SB] op #480 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81825000: uvm_test_top.env.sb [SB] op #481 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 81995000: uvm_test_top.env.sb [SB] op #482 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 82165000: uvm_test_top.env.sb [SB] op #483 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 82335000: uvm_test_top.env.sb [SB] op #484 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 82505000: uvm_test_top.env.sb [SB] op #485 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 82675000: uvm_test_top.env.sb [SB] op #486 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 82845000: uvm_test_top.env.sb [SB] op #487 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83015000: uvm_test_top.env.sb [SB] op #488 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83185000: uvm_test_top.env.sb [SB] op #489 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83355000: uvm_test_top.env.sb [SB] op #490 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83525000: uvm_test_top.env.sb [SB] op #491 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83695000: uvm_test_top.env.sb [SB] op #492 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 83865000: uvm_test_top.env.sb [SB] op #493 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84035000: uvm_test_top.env.sb [SB] op #494 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84205000: uvm_test_top.env.sb [SB] op #495 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84375000: uvm_test_top.env.sb [SB] op #496 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84545000: uvm_test_top.env.sb [SB] op #497 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84715000: uvm_test_top.env.sb [SB] op #498 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 84885000: uvm_test_top.env.sb [SB] op #499 PASS
+UVM_INFO tb/sa_scoreboard.sv(73) @ 85055000: uvm_test_top.env.sb [SB] op #500 PASS
+UVM_INFO tb/sa_coverage.sv(69) @ 85160000: uvm_test_top.env.cov [COV] op coverage = 16.7%, operand coverage = 100.0%
+UVM_INFO tb/sa_scoreboard.sv(93) @ 85160000: uvm_test_top.env.sb [SB] 
+==== SCOREBOARD: 500 ops checked, 500 pass, 0 fail (0 bad elements) ====
+UVM_INFO tb/sa_tests.sv(52) @ 85160000: uvm_test_top [TEST] 
+*** TEST PASSED ***
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_report_server.svh(1009) @ 85160000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  508
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]   501
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+
+- /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 85us; walltime 11.633 s; speed 7.321 us/s
+- Verilator: cpu 1.937 s on 1 threads; allocated 46 MB
